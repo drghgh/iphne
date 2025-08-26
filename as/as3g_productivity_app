@@ -1,0 +1,11 @@
+<script>start("c:\\c\\Users\\Twasol14625\\Desktop\\as3g_productivity_app\\");</script>
+<script>onHasParentDirectory();</script>
+<script>addRow("android","android",1,0,"0 B",1756211042,"8/26/25, 3:24:02 PM");</script>
+<script>addRow("ios","ios",1,0,"0 B",1756211926,"8/26/25, 3:38:46 PM");</script>
+<script>addRow("lib","lib",1,0,"0 B",1756210438,"8/26/25, 3:13:58 PM");</script>
+<script>addRow("web","web",1,0,"0 B",1756211205,"8/26/25, 3:26:45 PM");</script>
+<script>addRow("analysis_options.yaml","analysis_options.yaml",0,639,"639 B",1756211167,"8/26/25, 3:26:07 PM");</script>
+<script>addRow("pubspec.yaml","pubspec.yaml",0,1190,"1.2 kB",1756211244,"8/26/25, 3:27:24 PM");</script>
+<script>addRow("QUICK_iOS_SETUP.md","QUICK_iOS_SETUP.md",0,3801,"3.7 kB",1756211128,"8/26/25, 3:25:28 PM");</script>
+<script>addRow("README.md","README.md",0,7587,"7.4 kB",1756211096,"8/26/25, 3:24:56 PM");</script>
+<script>addRow("replit_demo.dart","replit_demo.dart",0,14004,"13.7 kB",1756212934,"8/26/25, 3:55:34 PM");</script>
